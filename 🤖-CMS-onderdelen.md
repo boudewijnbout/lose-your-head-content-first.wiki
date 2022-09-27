@@ -1,1 +1,1 @@
-.
+Om erachter te komen hoe ik mijn CMS wilde gaan indelen heb ik gekeken of er content onderdelen die vaker dan één keer op een pagina voorkomen.
