@@ -1,4 +1,4 @@
-# 👋 Welkom
+## 👋 Welkom
 
 In deze wiki zijn de resultaten van mijn onderzoek naar de content van de CMD Midterm website te vinden.
 
