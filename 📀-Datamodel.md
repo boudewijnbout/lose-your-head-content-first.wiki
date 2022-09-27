@@ -1,1 +1,1 @@
-<img width="800" alt="Schermafbeelding 2022-09-27 om 17 09 05" src="https://user-images.githubusercontent.com/45170095/192564635-973ed829-31ec-4129-a04b-5257f1ab0e05.png">
+<img width="900" alt="Schermafbeelding 2022-09-27 om 17 10 31" src="https://user-images.githubusercontent.com/45170095/192564997-65b49326-e9e8-4973-8c2a-4361c15acf91.png">
